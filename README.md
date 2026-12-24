@@ -21,15 +21,3 @@ IT graduate and builder based near Vienna, Austria. I like building small, pract
 ## Tech I use
 
 Python · MCP · Playwright/SVG · SQLite · Linux servers · AI coding agents (Grok, Claude)
-
-
-
-
-
-
-
-
-
-
-
-
